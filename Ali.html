@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>DR4K7H ALI</title>
+<link href="https://fonts.googleapis.com/css2?family=Jolly+Lodger&family=Almendra+SC&display=swap" rel="stylesheet">
+<style>
+    /* Paksa background hitam pekat */
+    html, body {
+        background-color: #000 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+        overflow: hidden !important;
+        color: #fff !important;
+    }
+</style>
+</head>
+<!-- Tambahkan style langsung di body untuk memaksa flexbox -->
+<body style="background-color: #000; margin: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; font-family: 'Almendra SC', serif; overflow: hidden; position: relative;">
+
+    <!-- Canvas Partikel -->
+    <canvas id="particles" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;"></canvas>
+
+    <!-- Konten Utama -->
+    <div style="position: relative; z-index: 10; text-align: center; padding: 20px; display: flex; flex-direction: column; align-items: center;">
+        
+        <img src="https://f.top4top.io/p_39669zulg0.jpeg" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 20px rgba(255,0,0,0.5); margin-bottom: 20px;">
+        
+        <div style="color: #777; font-size: 11px; letter-spacing: 3px; margin-bottom: 10px; text-transform: uppercase;">DR4K7H ALI WAS HERE</div>
+        
+        <h1 style="font-family: 'Jolly Lodger', cursive; font-size: 45px; color: #fff; text-shadow: 0 0 15px #ff0000; margin: 0 0 20px 0; font-weight: normal; line-height: 1.1;">HACKED BY DR4K7H ALI</h1>
+        
+        <div style="color: #aaa; font-size: 13px; line-height: 2; margin-bottom: 25px;">
+            Dunia begitu atlantis banyak manuisa berhati iblis.<br>
+            Tidak perlu kata' hanya butuh aksi nyata.<br>
+            <span style="color: #ff3333; font-weight: bold; display: block; margin-top: 10px;">Some things are better left behind.</span>
+        </div>
+        
+        <div style="font-family: 'Jolly Lodger', cursive; font-size: 26px; color: #b71c1c; text-shadow: 0 0 10px #700000; margin-bottom: 15px;">✦ DR4K7H CYBER TEAM ✦</div>
+        
+        <div style="color: #444; font-size: 10px; letter-spacing: 4px;">THANKS TO : ANONPIS - ALVAXPLOIT - ANON404 - VextraNexsus - Yoman - Cyper404 - vanoXploit - hubzXjrintel - 0xmilo - Fuad - ApipXploit - ANON505 - MR.SONIC - MR.ELANG X PLOIT - Zyphor - MR.ALIXPLOIT - ANON505 .</div>
+
+    </div>
+
+    <!-- Script Animasi -->
+    <script>
+        window.onload = function() {
+            var canvas = document.getElementById('particles');
+            var ctx = canvas.getContext('2d');
+            var particles = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+
+            function createParticles() {
+                particles = [];
+                var count = window.innerWidth < 768 ? 40 : 80;
+                for (var i = 0; i < count; i++) {
+                    particles.push({
+                        x: Math.random() * canvas.width,
+                        y: Math.random() * canvas.height,
+                        size: Math.random() * 1.5 + 0.5,
+                        speed: Math.random() * 0.8 + 0.3
+                    });
+                }
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (var i = 0; i < particles.length; i++) {
+                    var p = particles[i];
+                    p.y -= p.speed;
+                    if (p.y < 0) {
+                        p.y = canvas.height;
+                        p.x = Math.random() * canvas.width;
+                    }
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(255, 30, 60, 0.7)';
+                    ctx.shadowBlur = 8;
+                    ctx.shadowColor = '#ff0000';
+                    ctx.fill();
+                }
+                requestAnimationFrame(animate);
+            }
+
+            window.addEventListener('resize', function() {
+                resize();
+                createParticles();
+            });
+
+            resize();
+            createParticles();
+            animate();
+        };
+    </script>
+</body>
+</html>
